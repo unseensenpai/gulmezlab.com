@@ -16,7 +16,7 @@
 [![KPSS Rehber](https://img.shields.io/badge/KPSS%20Rehber-1E4FB8?style=for-the-badge)](https://kpss.gulmezlab.com/)
 [![Belge](https://img.shields.io/badge/Belge-8E2F62?style=for-the-badge)](https://belge.gulmezlab.com/ru/)
 [![Quiz](https://img.shields.io/badge/Quiz-515D17?style=for-the-badge)](https://quiz.gulmezlab.com/ru/)
-[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.unseensenpai.com/ru/)
+[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.gulmezlab.com/ru/)
 [![Tunnel](https://img.shields.io/badge/Tunnel-0A5F57?style=for-the-badge)](https://tunnel.gulmezlab.com/ru/)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de.md) · **Русский**
@@ -30,7 +30,7 @@
 - **Бесплатно и без рекламы.** Никаких платных ограничений и баннеров.
 - **Большинство приложений работает без аккаунта.** Один необязательный аккаунт подходит ко всем.
 - **Файлы остаются у вас.** Tools и Belge обрабатывают их в браузере; на сервере работает только загрузчик видео.
-- **Два адреса, одно приложение.** Все, кроме Retro Arcade, открываются и на `*.unseensenpai.com`.
+- **Два адреса, одно приложение.** Все приложения открываются и на `*.unseensenpai.com`.
 
 ## Приложения
 
@@ -98,7 +98,7 @@
 
 <img src="screenshots/quiz-en-desktop.png" alt="Quiz" height="330" />&nbsp;&nbsp;<img src="screenshots/quiz-en-mobile.png" alt="Quiz (mobile)" height="330" />
 
-### Retro Arcade · [retro.unseensenpai.com](https://retro.unseensenpai.com/ru/)
+### Retro Arcade · [retro.gulmezlab.com](https://retro.gulmezlab.com/ru/)
 
 Ретро-автомат и NES для двух игроков онлайн прямо в браузере.
 
@@ -116,7 +116,7 @@
 
 ---
 
-[Состояние сервисов](https://status.unseensenpai.com/ru/) · Нашли ошибку или есть идея? Откройте [issue](../../issues).
+[Состояние сервисов](https://status.gulmezlab.com/ru/) · Нашли ошибку или есть идея? Откройте [issue](../../issues).
 
 Этот репозиторий знакомит с сайтами; исходного кода здесь нет.
 

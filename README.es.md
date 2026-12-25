@@ -16,7 +16,7 @@ Creadas por Said Gülmez. Sin anuncios; casi todas funcionan sin cuenta.
 [![KPSS Rehber](https://img.shields.io/badge/KPSS%20Rehber-1E4FB8?style=for-the-badge)](https://kpss.gulmezlab.com/)
 [![Belge](https://img.shields.io/badge/Belge-8E2F62?style=for-the-badge)](https://belge.gulmezlab.com/es/)
 [![Quiz](https://img.shields.io/badge/Quiz-515D17?style=for-the-badge)](https://quiz.gulmezlab.com/es/)
-[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.unseensenpai.com/es/)
+[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.gulmezlab.com/es/)
 [![Tunnel](https://img.shields.io/badge/Tunnel-0A5F57?style=for-the-badge)](https://tunnel.gulmezlab.com/es/)
 
 [English](README.md) · [Türkçe](README.tr.md) · **Español** · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -30,7 +30,7 @@ Creadas por Said Gülmez. Sin anuncios; casi todas funcionan sin cuenta.
 - **Gratis y sin anuncios.** Sin muros de pago ni banners.
 - **La mayoría funciona sin cuenta.** Una sola cuenta opcional sirve para todas.
 - **Tus archivos se quedan contigo.** Tools y Belge los procesan en tu navegador; solo el descargador de vídeo funciona en el servidor.
-- **Dos direcciones, una aplicación.** Salvo Retro Arcade, todas funcionan también en `*.unseensenpai.com`.
+- **Dos direcciones, una aplicación.** Todas funcionan también en `*.unseensenpai.com`.
 
 ## Las aplicaciones
 
@@ -98,7 +98,7 @@ Idiomas: TR · EN · ES · PT · DE · RU
 
 <img src="screenshots/quiz-en-desktop.png" alt="Quiz" height="330" />&nbsp;&nbsp;<img src="screenshots/quiz-en-mobile.png" alt="Quiz (mobile)" height="330" />
 
-### Retro Arcade · [retro.unseensenpai.com](https://retro.unseensenpai.com/es/)
+### Retro Arcade · [retro.gulmezlab.com](https://retro.gulmezlab.com/es/)
 
 Consola retro y NES en línea para dos jugadores en tu navegador.
 
@@ -116,7 +116,7 @@ Idiomas: TR · EN · ES · PT · DE · RU
 
 ---
 
-[Estado de los servicios en directo](https://status.unseensenpai.com/es/) · ¿Has encontrado un error o tienes una idea? Abre un [issue](../../issues).
+[Estado de los servicios en directo](https://status.gulmezlab.com/es/) · ¿Has encontrado un error o tienes una idea? Abre un [issue](../../issues).
 
 Este repositorio presenta los sitios; su código fuente no está aquí.
 

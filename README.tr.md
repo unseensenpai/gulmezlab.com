@@ -16,7 +16,7 @@ Said Gülmez geliştiriyor. Reklamsız; çoğu hesap açmadan çalışır.
 [![KPSS Rehber](https://img.shields.io/badge/KPSS%20Rehber-1E4FB8?style=for-the-badge)](https://kpss.gulmezlab.com/)
 [![Belge](https://img.shields.io/badge/Belge-8E2F62?style=for-the-badge)](https://belge.gulmezlab.com/)
 [![Quiz](https://img.shields.io/badge/Quiz-515D17?style=for-the-badge)](https://quiz.gulmezlab.com/)
-[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.unseensenpai.com/)
+[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.gulmezlab.com/)
 [![Tunnel](https://img.shields.io/badge/Tunnel-0A5F57?style=for-the-badge)](https://tunnel.gulmezlab.com/)
 
 [English](README.md) · **Türkçe** · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -30,7 +30,7 @@ Said Gülmez geliştiriyor. Reklamsız; çoğu hesap açmadan çalışır.
 - **Ücretsiz ve reklamsız.** Ödeme duvarı yok, banner yok.
 - **Çoğu uygulama hesap açmadan çalışır.** İsteğe bağlı tek hesapla hepsine girersin.
 - **Dosyaların sende kalır.** Tools ve Belge dosyaları tarayıcında işler; yalnızca video indirici sunucuda çalışır.
-- **İki adres, tek uygulama.** Retro Arcade dışındaki her uygulama `*.unseensenpai.com` adresinde de açılır.
+- **İki adres, tek uygulama.** Her uygulama `*.unseensenpai.com` adresinde de açılır.
 
 ## Uygulamalar
 
@@ -98,7 +98,7 @@ Diller: TR · EN · ES · PT · DE · RU
 
 <img src="screenshots/quiz-tr-desktop.png" alt="Quiz" height="330" />&nbsp;&nbsp;<img src="screenshots/quiz-tr-mobile.png" alt="Quiz (mobile)" height="330" />
 
-### Retro Arcade · [retro.unseensenpai.com](https://retro.unseensenpai.com/)
+### Retro Arcade · [retro.gulmezlab.com](https://retro.gulmezlab.com/)
 
 Tarayıcıda 2 kişilik online NES ve retro oyun kabini.
 
@@ -116,7 +116,7 @@ Diller: TR · EN · ES · PT · DE · RU
 
 ---
 
-[Canlı servis durumu](https://status.unseensenpai.com/) · Hata bulduysan ya da önerin varsa [issue](../../issues) açabilirsin.
+[Canlı servis durumu](https://status.gulmezlab.com/) · Hata bulduysan ya da önerin varsa [issue](../../issues) açabilirsin.
 
 Bu repo siteleri tanıtır; kaynak kodları burada değil.
 

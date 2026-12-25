@@ -16,7 +16,7 @@ Criados por Said Gülmez. Sem anúncios; a maioria funciona sem conta.
 [![KPSS Rehber](https://img.shields.io/badge/KPSS%20Rehber-1E4FB8?style=for-the-badge)](https://kpss.gulmezlab.com/)
 [![Belge](https://img.shields.io/badge/Belge-8E2F62?style=for-the-badge)](https://belge.gulmezlab.com/pt/)
 [![Quiz](https://img.shields.io/badge/Quiz-515D17?style=for-the-badge)](https://quiz.gulmezlab.com/pt/)
-[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.unseensenpai.com/pt/)
+[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.gulmezlab.com/pt/)
 [![Tunnel](https://img.shields.io/badge/Tunnel-0A5F57?style=for-the-badge)](https://tunnel.gulmezlab.com/pt/)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · **Português (BR)** · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -30,7 +30,7 @@ Criados por Said Gülmez. Sem anúncios; a maioria funciona sem conta.
 - **Grátis e sem anúncios.** Sem paywall, sem banners.
 - **A maioria funciona sem conta.** Uma única conta opcional vale para todos.
 - **Seus arquivos ficam com você.** Tools e Belge processam os arquivos no navegador; só o baixador de vídeo roda no servidor.
-- **Dois endereços, um app.** Exceto o Retro Arcade, todos também funcionam em `*.unseensenpai.com`.
+- **Dois endereços, um app.** Todos também funcionam em `*.unseensenpai.com`.
 
 ## Os aplicativos
 
@@ -98,7 +98,7 @@ Idiomas: TR · EN · ES · PT · DE · RU
 
 <img src="screenshots/quiz-en-desktop.png" alt="Quiz" height="330" />&nbsp;&nbsp;<img src="screenshots/quiz-en-mobile.png" alt="Quiz (mobile)" height="330" />
 
-### Retro Arcade · [retro.unseensenpai.com](https://retro.unseensenpai.com/pt/)
+### Retro Arcade · [retro.gulmezlab.com](https://retro.gulmezlab.com/pt/)
 
 Fliperama retrô e NES online para dois jogadores no navegador.
 
@@ -116,7 +116,7 @@ Idiomas: TR · EN · ES · PT · DE · RU
 
 ---
 
-[Status dos serviços ao vivo](https://status.unseensenpai.com/pt/) · Encontrou um erro ou tem uma ideia? Abra uma [issue](../../issues).
+[Status dos serviços ao vivo](https://status.gulmezlab.com/pt/) · Encontrou um erro ou tem uma ideia? Abra uma [issue](../../issues).
 
 Este repositório apresenta os sites; o código-fonte não está aqui.
 

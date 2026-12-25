@@ -16,7 +16,7 @@ Built by Said Gülmez. No ads; most work without an account.
 [![KPSS Rehber](https://img.shields.io/badge/KPSS%20Rehber-1E4FB8?style=for-the-badge)](https://kpss.gulmezlab.com/en/)
 [![Belge](https://img.shields.io/badge/Belge-8E2F62?style=for-the-badge)](https://belge.gulmezlab.com/en/)
 [![Quiz](https://img.shields.io/badge/Quiz-515D17?style=for-the-badge)](https://quiz.gulmezlab.com/en/)
-[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.unseensenpai.com/en/)
+[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.gulmezlab.com/en/)
 [![Tunnel](https://img.shields.io/badge/Tunnel-0A5F57?style=for-the-badge)](https://tunnel.gulmezlab.com/en/)
 
 **English** · [Türkçe](README.tr.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -30,7 +30,7 @@ Built by Said Gülmez. No ads; most work without an account.
 - **Free and ad-free.** No paywalls, no banners.
 - **Most apps work without an account.** One optional account signs you in to all of them.
 - **Your files stay with you.** Tools and Belge process files in your browser; only the video downloader runs on the server.
-- **Two addresses, one app.** Except for Retro Arcade, every app also runs at `*.unseensenpai.com`.
+- **Two addresses, one app.** Every app also runs at `*.unseensenpai.com`.
 
 ## The apps
 
@@ -98,7 +98,7 @@ Languages: TR · EN · ES · PT · DE · RU
 
 <img src="screenshots/quiz-en-desktop.png" alt="Quiz" height="330" />&nbsp;&nbsp;<img src="screenshots/quiz-en-mobile.png" alt="Quiz (mobile)" height="330" />
 
-### Retro Arcade · [retro.unseensenpai.com](https://retro.unseensenpai.com/en/)
+### Retro Arcade · [retro.gulmezlab.com](https://retro.gulmezlab.com/en/)
 
 Two-player online NES and retro game cabinet in your browser.
 
@@ -116,7 +116,7 @@ Languages: TR · EN · ES · PT · DE · RU
 
 ---
 
-[Live service status](https://status.unseensenpai.com/en/) · Found a bug or have an idea? Open an [issue](../../issues).
+[Live service status](https://status.gulmezlab.com/en/) · Found a bug or have an idea? Open an [issue](../../issues).
 
 This repository introduces the sites; their source code is not here.
 

@@ -16,7 +16,7 @@ Entwickelt von Said Gülmez. Werbefrei; das meiste läuft ohne Konto.
 [![KPSS Rehber](https://img.shields.io/badge/KPSS%20Rehber-1E4FB8?style=for-the-badge)](https://kpss.gulmezlab.com/)
 [![Belge](https://img.shields.io/badge/Belge-8E2F62?style=for-the-badge)](https://belge.gulmezlab.com/de/)
 [![Quiz](https://img.shields.io/badge/Quiz-515D17?style=for-the-badge)](https://quiz.gulmezlab.com/de/)
-[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.unseensenpai.com/de/)
+[![Retro Arcade](https://img.shields.io/badge/Retro%20Arcade-C23B22?style=for-the-badge)](https://retro.gulmezlab.com/de/)
 [![Tunnel](https://img.shields.io/badge/Tunnel-0A5F57?style=for-the-badge)](https://tunnel.gulmezlab.com/de/)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [Português (BR)](README.pt-BR.md) · **Deutsch** · [Русский](README.ru.md)
@@ -30,7 +30,7 @@ Entwickelt von Said Gülmez. Werbefrei; das meiste läuft ohne Konto.
 - **Kostenlos und werbefrei.** Keine Bezahlschranken, keine Banner.
 - **Die meisten Apps laufen ohne Konto.** Ein optionales Konto gilt für alle.
 - **Deine Dateien bleiben bei dir.** Tools und Belge verarbeiten sie im Browser; nur der Video-Downloader läuft auf dem Server.
-- **Zwei Adressen, eine App.** Außer Retro Arcade läuft jede App auch unter `*.unseensenpai.com`.
+- **Zwei Adressen, eine App.** Jede App läuft auch unter `*.unseensenpai.com`.
 
 ## Die Apps
 
@@ -98,7 +98,7 @@ Sprachen: TR · EN · ES · PT · DE · RU
 
 <img src="screenshots/quiz-en-desktop.png" alt="Quiz" height="330" />&nbsp;&nbsp;<img src="screenshots/quiz-en-mobile.png" alt="Quiz (mobile)" height="330" />
 
-### Retro Arcade · [retro.unseensenpai.com](https://retro.unseensenpai.com/de/)
+### Retro Arcade · [retro.gulmezlab.com](https://retro.gulmezlab.com/de/)
 
 Retro- und NES-Spielautomat für zwei Spieler online im Browser.
 
@@ -116,7 +116,7 @@ Sprachen: TR · EN · ES · PT · DE · RU
 
 ---
 
-[Aktueller Dienststatus](https://status.unseensenpai.com/de/) · Fehler gefunden oder eine Idee? Öffne ein [Issue](../../issues).
+[Aktueller Dienststatus](https://status.gulmezlab.com/de/) · Fehler gefunden oder eine Idee? Öffne ein [Issue](../../issues).
 
 Dieses Repository stellt die Seiten vor; ihr Quellcode liegt nicht hier.
 
