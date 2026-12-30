@@ -60,7 +60,7 @@ Idiomas: TR · EN · ES · PT · DE · RU
 
 ### Tools · [tools.gulmezlab.com](https://tools.gulmezlab.com/pt/)
 
-38 ferramentas para imagem, PDF, áudio, vídeo, desenvolvimento, design e texto. Os arquivos são processados no navegador; o baixador de vídeo usa o servidor.
+39 ferramentas para imagem, PDF, áudio, vídeo, desenvolvimento, design e texto. Os arquivos são processados no navegador; o baixador de vídeo usa o servidor.
 
 Idiomas: TR · EN · ES · PT · DE · RU
 

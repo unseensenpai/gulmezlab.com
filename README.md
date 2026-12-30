@@ -60,7 +60,7 @@ Languages: TR · EN · ES · PT · DE · RU
 
 ### Tools · [tools.gulmezlab.com](https://tools.gulmezlab.com/en/)
 
-38 tools for images, PDF, audio, video, developers, design and text. Files are processed in the browser; the video downloader runs on the server.
+39 tools for images, PDF, audio, video, developers, design and text. Files are processed in the browser; the video downloader runs on the server.
 
 Languages: TR · EN · ES · PT · DE · RU
 
