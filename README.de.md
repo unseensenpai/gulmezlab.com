@@ -60,7 +60,7 @@ Sprachen: TR · EN · ES · PT · DE · RU
 
 ### Tools · [tools.gulmezlab.com](https://tools.gulmezlab.com/de/)
 
-39 Tools für Bilder, PDF, Audio, Video, Entwicklung, Design und Text. Dateien werden im Browser verarbeitet; der Video-Downloader läuft auf dem Server.
+40 Tools für Bilder, PDF, Audio, Video, Entwicklung, Design und Text. Dateien werden im Browser verarbeitet; der Video-Downloader läuft auf dem Server.
 
 Sprachen: TR · EN · ES · PT · DE · RU
 

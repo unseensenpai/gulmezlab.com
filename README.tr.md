@@ -60,7 +60,7 @@ Diller: TR · EN · ES · PT · DE · RU
 
 ### Tools · [tools.gulmezlab.com](https://tools.gulmezlab.com/)
 
-Görsel, PDF, ses, video, geliştirici, tasarım ve metin için 39 araç. Dosyalar tarayıcıda işlenir; video indirici sunucuda çalışır.
+Görsel, PDF, ses, video, geliştirici, tasarım ve metin için 40 araç. Dosyalar tarayıcıda işlenir; video indirici sunucuda çalışır.
 
 Diller: TR · EN · ES · PT · DE · RU
 
