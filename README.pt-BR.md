@@ -30,7 +30,6 @@ Criados por Said Gülmez. Sem anúncios; a maioria funciona sem conta.
 - **Grátis e sem anúncios.** Sem paywall, sem banners.
 - **A maioria funciona sem conta.** Uma única conta opcional vale para todos.
 - **Seus arquivos ficam com você.** Tools e Belge processam os arquivos no navegador; só o baixador de vídeo roda no servidor.
-- **Dois endereços, um app.** Todos também funcionam em `*.unseensenpai.com`.
 
 ## Os aplicativos
 

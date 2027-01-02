@@ -30,7 +30,6 @@ Creadas por Said Gülmez. Sin anuncios; casi todas funcionan sin cuenta.
 - **Gratis y sin anuncios.** Sin muros de pago ni banners.
 - **La mayoría funciona sin cuenta.** Una sola cuenta opcional sirve para todas.
 - **Tus archivos se quedan contigo.** Tools y Belge los procesan en tu navegador; solo el descargador de vídeo funciona en el servidor.
-- **Dos direcciones, una aplicación.** Todas funcionan también en `*.unseensenpai.com`.
 
 ## Las aplicaciones
 

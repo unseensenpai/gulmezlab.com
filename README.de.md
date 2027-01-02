@@ -30,7 +30,6 @@ Entwickelt von Said Gülmez. Werbefrei; das meiste läuft ohne Konto.
 - **Kostenlos und werbefrei.** Keine Bezahlschranken, keine Banner.
 - **Die meisten Apps laufen ohne Konto.** Ein optionales Konto gilt für alle.
 - **Deine Dateien bleiben bei dir.** Tools und Belge verarbeiten sie im Browser; nur der Video-Downloader läuft auf dem Server.
-- **Zwei Adressen, eine App.** Jede App läuft auch unter `*.unseensenpai.com`.
 
 ## Die Apps
 

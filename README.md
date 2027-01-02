@@ -30,7 +30,6 @@ Built by Said Gülmez. No ads; most work without an account.
 - **Free and ad-free.** No paywalls, no banners.
 - **Most apps work without an account.** One optional account signs you in to all of them.
 - **Your files stay with you.** Tools and Belge process files in your browser; only the video downloader runs on the server.
-- **Two addresses, one app.** Every app also runs at `*.unseensenpai.com`.
 
 ## The apps
 

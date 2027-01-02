@@ -30,7 +30,6 @@ Said Gülmez geliştiriyor. Reklamsız; çoğu hesap açmadan çalışır.
 - **Ücretsiz ve reklamsız.** Ödeme duvarı yok, banner yok.
 - **Çoğu uygulama hesap açmadan çalışır.** İsteğe bağlı tek hesapla hepsine girersin.
 - **Dosyaların sende kalır.** Tools ve Belge dosyaları tarayıcında işler; yalnızca video indirici sunucuda çalışır.
-- **İki adres, tek uygulama.** Her uygulama `*.unseensenpai.com` adresinde de açılır.
 
 ## Uygulamalar
 
